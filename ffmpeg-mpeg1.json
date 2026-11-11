@@ -2,22 +2,35 @@
     "name": "ffmpeg-mpeg1",
     "version": "1.0.2",
     "description": "ffmpeg mpeg1 decoder",
-    "filters":["ffdec","rfmpgvid","m2psdmx"],
+    "filters": [
+        "ffdec",
+        "rfmpgvid",
+        "m2psdmx"
+    ],
     "help": "This is a reduced version of ffmpeg adapted to decode mpeg1 contents in a canvas.",
     "support": [
         "video"
     ],
-    "sources":"https://bevara.ddns.net/sources/ffmpeg-mpeg1.accessor",
-    "filter_source":{
-        "ffdec" : "ff_dec-mpeg1.c",
-        "rfmpgvid" : "reframe_mpegvid.c",
-        "m2psdmx" : "dmx_mpegps.c"
+    "sources": "https://bevara.ddns.net/sources/ffmpeg-mpeg1.accessor",
+    "filter_source": {
+        "ffdec": "ff_dec-mpeg1.c",
+        "rfmpgvid": "reframe_mpegvid.c",
+        "m2psdmx": "dmx_mpegps.c"
     },
-    "Format": ["MPEG Video", "MPEG-PS"],
-    "extension":{
-      "mpg" : "canvas"
+    "Format": [
+        "MPEG Video",
+        "MPEG-PS"
+    ],
+    "extension": {
+        "mpg": "canvas"
     },
-    "using": ["mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4"],
+    "using": [
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5"
+    ],
     "runtime": {
         "ffdec": {
             "outputs": [
